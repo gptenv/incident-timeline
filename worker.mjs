@@ -1,0 +1,4 @@
+import { createProductWorker } from './product-worker.mjs';
+import { incidentTimeline } from './core.mjs';
+const example = {"window_seconds": 300, "events": [{"at": "2026-12-01T10:00:00Z", "source": "deploy", "service": "api", "type": "release", "summary": "v2.4 deployed"}, {"at": "2026-12-01T10:02:00Z", "source": "metric", "service": "api", "type": "error_rate", "summary": "5xx increased"}]};
+export default createProductWorker({ operationId: 'correlate_incident', name: 'Incident Timeline Correlator', path: '/v1/timeline', description: "Normalize supplied deploy, feature-flag, metric and log events into a chronological incident timeline with transparent time-window correlations.", price: '0.04', example, schema: {type:'object',additionalProperties:true}, run: incidentTimeline, privacy: "Events are evaluated from this request only; no telemetry is fetched or retained." });
