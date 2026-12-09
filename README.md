@@ -38,4 +38,8 @@ Events are evaluated from this request only; no telemetry is fetched or retained
 
 Contact: jeremy@jeremycarter.ca
 
+## Support
+
+If this tool saves you time, you can sponsor its development: [defcron](https://github.com/sponsors/defcron) or [gptenv](https://github.com/sponsors/gptenv).
+
 MIT License.
