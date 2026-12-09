@@ -33,7 +33,7 @@ Normalize supplied deploy, feature-flag, metric and log events into a chronologi
 
 ## Deploy
 
-Requires Node.js and a Cloudflare account. `npm ci`, then `npm run deploy`. The included `PAY_TO` is the existing shared public Base recipient. Never send a payment without the caller's explicit authorization.
+Requires Node.js and a Cloudflare account. `npm ci`, then set a fresh public Base USDC recipient with `npx wrangler secret put PAY_TO` before `npm run deploy`. Paid routes fail closed until `PAY_TO` is configured. Never send a payment without the caller's explicit authorization.
 
 ## Scope and privacy
 
