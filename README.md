@@ -4,6 +4,9 @@ Normalize supplied deploy, feature-flag, metric and log events into a chronologi
 
 **Paid API:** `POST /v1/timeline` — 0.04 USDC on Base with x402. **Free example:** `GET /example`. **Health:** `GET /health`.
 
+**Support development:** [Sponsor defcron](https://github.com/sponsors/defcron) or [Sponsor gptenv](https://github.com/sponsors/gptenv).
+
+
 ## Example request
 
 ```json
@@ -37,9 +40,5 @@ Requires Node.js and a Cloudflare account. `npm ci`, then `npm run deploy`. The 
 Events are evaluated from this request only; no telemetry is fetched or retained. The service returns a deterministic report and does not retain request bodies. Review all output before acting on it.
 
 Contact: jeremy@jeremycarter.ca
-
-## Support
-
-If this tool saves you time, you can sponsor its development: [defcron](https://github.com/sponsors/defcron) or [gptenv](https://github.com/sponsors/gptenv).
 
 MIT License.
